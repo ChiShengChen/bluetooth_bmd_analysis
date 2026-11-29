@@ -1,0 +1,27 @@
+{
+  "address": "C0:FF:EE:00:00:01",
+  "connection_handle": 64,
+  "notify_handle": 18,
+  "n_notifications_generated": 400,
+  "missing_seq": [
+    150,
+    151
+  ],
+  "duplicate_seq": 250,
+  "fragmented_seq": 50,
+  "pdm": {
+    "clock_hz": 256000,
+    "decimation": 32,
+    "tone_hz": 400.0,
+    "bit_order": "msb",
+    "payload_offset": 4,
+    "payload_length": 40
+  },
+  "sequence": {
+    "offset": 2,
+    "width": 2,
+    "endian": "little"
+  },
+  "total_packets": 427,
+  "warning": "SYNTHETIC fixture - not captured from any real device"
+}

@@ -1,0 +1,2117 @@
+[
+ {
+  "_index": "packets-synthetic",
+  "_type": "doc",
+  "_score": null,
+  "_source": {
+   "layers": {
+    "frame_raw": [
+     "01030c00",
+     0,
+     4,
+     0,
+     1
+    ],
+    "frame": {
+     "frame.time_epoch": "1700000000.000000000",
+     "frame.number": "1",
+     "frame.len": "4",
+     "frame.cap_len": "4",
+     "frame.protocols": "bluetooth:hci_h4:bthci_cmd"
+    },
+    "bluetooth": {
+     "bluetooth.src": "host",
+     "bluetooth.dst": "controller"
+    },
+    "hci_h4_raw": [
+     "01",
+     0,
+     1,
+     0,
+     1
+    ],
+    "hci_h4": {
+     "hci_h4.type": "0x01",
+     "hci_h4.direction": "0x00"
+    },
+    "bthci_cmd": {
+     "bthci_cmd.opcode": "0x0c03"
+    }
+   }
+  }
+ },
+ {
+  "_index": "packets-synthetic",
+  "_type": "doc",
+  "_score": null,
+  "_source": {
+   "layers": {
+    "frame_raw": [
+     "040e0401030c00",
+     0,
+     7,
+     0,
+     1
+    ],
+    "frame": {
+     "frame.time_epoch": "1700000000.000800000",
+     "frame.number": "2",
+     "frame.len": "7",
+     "frame.cap_len": "7",
+     "frame.protocols": "bluetooth:hci_h4:bthci_evt"
+    },
+    "bluetooth": {
+     "bluetooth.src": "controller",
+     "bluetooth.dst": "host"
+    },
+    "hci_h4_raw": [
+     "04",
+     0,
+     1,
+     0,
+     1
+    ],
+    "hci_h4": {
+     "hci_h4.type": "0x04",
+     "hci_h4.direction": "0x01"
+    },
+    "bthci_evt": {
+     "bthci_evt.code": "0x0e"
+    }
+   }
+  }
+ },
+ {
+  "_index": "packets-synthetic",
+  "_type": "doc",
+  "_score": null,
+  "_source": {
+   "layers": {
+    "frame_raw": [
+     "010c20020100",
+     0,
+     6,
+     0,
+     1
+    ],
+    "frame": {
+     "frame.time_epoch": "1700000000.001000000",
+     "frame.number": "3",
+     "frame.len": "6",
+     "frame.cap_len": "6",
+     "frame.protocols": "bluetooth:hci_h4:bthci_cmd"
+    },
+    "bluetooth": {
+     "bluetooth.src": "host",
+     "bluetooth.dst": "controller"
+    },
+    "hci_h4_raw": [
+     "01",
+     0,
+     1,
+     0,
+     1
+    ],
+    "hci_h4": {
+     "hci_h4.type": "0x01",
+     "hci_h4.direction": "0x00"
+    },
+    "bthci_cmd": {
+     "bthci_cmd.opcode": "0x200c"
+    }
+   }
+  }
+ },
+ {
+  "_index": "packets-synthetic",
+  "_type": "doc",
+  "_score": null,
+  "_source": {
+   "layers": {
+    "frame_raw": [
+     "040e04010c2000",
+     0,
+     7,
+     0,
+     1
+    ],
+    "frame": {
+     "frame.time_epoch": "1700000000.001300000",
+     "frame.number": "4",
+     "frame.len": "7",
+     "frame.cap_len": "7",
+     "frame.protocols": "bluetooth:hci_h4:bthci_evt"
+    },
+    "bluetooth": {
+     "bluetooth.src": "controller",
+     "bluetooth.dst": "host"
+    },
+    "hci_h4_raw": [
+     "04",
+     0,
+     1,
+     0,
+     1
+    ],
+    "hci_h4": {
+     "hci_h4.type": "0x04",
+     "hci_h4.direction": "0x01"
+    },
+    "bthci_evt": {
+     "bthci_evt.code": "0x0e"
+    }
+   }
+  }
+ },
+ {
+  "_index": "packets-synthetic",
+  "_type": "doc",
+  "_score": null,
+  "_source": {
+   "layers": {
+    "frame_raw": [
+     "043e1a02010000010000eeffc00e0201060a0953594e54482d50444dc4",
+     0,
+     29,
+     0,
+     1
+    ],
+    "frame": {
+     "frame.time_epoch": "1700000000.051300000",
+     "frame.number": "5",
+     "frame.len": "29",
+     "frame.cap_len": "29",
+     "frame.protocols": "bluetooth:hci_h4:bthci_evt"
+    },
+    "bluetooth": {
+     "bluetooth.src": "controller",
+     "bluetooth.dst": "host"
+    },
+    "hci_h4_raw": [
+     "04",
+     0,
+     1,
+     0,
+     1
+    ],
+    "hci_h4": {
+     "hci_h4.type": "0x04",
+     "hci_h4.direction": "0x01"
+    },
+    "bthci_evt": {
+     "bthci_evt.code": "0x3e"
+    }
+   }
+  }
+ },
+ {
+  "_index": "packets-synthetic",
+  "_type": "doc",
+  "_score": null,
+  "_source": {
+   "layers": {
+    "frame_raw": [
+     "010d2019600030000000010000eeffc000060006000000c80000000000",
+     0,
+     29,
+     0,
+     1
+    ],
+    "frame": {
+     "frame.time_epoch": "1700000000.052300000",
+     "frame.number": "6",
+     "frame.len": "29",
+     "frame.cap_len": "29",
+     "frame.protocols": "bluetooth:hci_h4:bthci_cmd"
+    },
+    "bluetooth": {
+     "bluetooth.src": "host",
+     "bluetooth.dst": "controller"
+    },
+    "hci_h4_raw": [
+     "01",
+     0,
+     1,
+     0,
+     1
+    ],
+    "hci_h4": {
+     "hci_h4.type": "0x01",
+     "hci_h4.direction": "0x00"
+    },
+    "bthci_cmd": {
+     "bthci_cmd.opcode": "0x200d"
+    }
+   }
+  }
+ },
+ {
+  "_index": "packets-synthetic",
+  "_type": "doc",
+  "_score": null,
+  "_source": {
+   "layers": {
+    "frame_raw": [
+     "040f0400010d20",
+     0,
+     7,
+     0,
+     1
+    ],
+    "frame": {
+     "frame.time_epoch": "1700000000.052600000",
+     "frame.number": "7",
+     "frame.len": "7",
+     "frame.cap_len": "7",
+     "frame.protocols": "bluetooth:hci_h4:bthci_evt"
+    },
+    "bluetooth": {
+     "bluetooth.src": "controller",
+     "bluetooth.dst": "host"
+    },
+    "hci_h4_raw": [
+     "04",
+     0,
+     1,
+     0,
+     1
+    ],
+    "hci_h4": {
+     "hci_h4.type": "0x04",
+     "hci_h4.direction": "0x01"
+    },
+    "bthci_evt": {
+     "bthci_evt.code": "0x0f"
+    }
+   }
+  }
+ },
+ {
+  "_index": "packets-synthetic",
+  "_type": "doc",
+  "_score": null,
+  "_source": {
+   "layers": {
+    "frame_raw": [
+     "043e13010040000000010000eeffc006000000c80000",
+     0,
+     22,
+     0,
+     1
+    ],
+    "frame": {
+     "frame.time_epoch": "1700000000.072600000",
+     "frame.number": "8",
+     "frame.len": "22",
+     "frame.cap_len": "22",
+     "frame.protocols": "bluetooth:hci_h4:bthci_evt"
+    },
+    "bluetooth": {
+     "bluetooth.src": "controller",
+     "bluetooth.dst": "host"
+    },
+    "hci_h4_raw": [
+     "04",
+     0,
+     1,
+     0,
+     1
+    ],
+    "hci_h4": {
+     "hci_h4.type": "0x04",
+     "hci_h4.direction": "0x01"
+    },
+    "bthci_evt": {
+     "bthci_evt.code": "0x3e"
+    }
+   }
+  }
+ },
+ {
+  "_index": "packets-synthetic",
+  "_type": "doc",
+  "_score": null,
+  "_source": {
+   "layers": {
+    "frame_raw": [
+     "02402007000300040002f700",
+     0,
+     12,
+     0,
+     1
+    ],
+    "frame": {
+     "frame.time_epoch": "1700000000.080100000",
+     "frame.number": "9",
+     "frame.len": "12",
+     "frame.cap_len": "12",
+     "frame.protocols": "bluetooth:hci_h4:bthci_acl:btl2cap:btatt"
+    },
+    "bluetooth": {
+     "bluetooth.src": "host",
+     "bluetooth.dst": "controller"
+    },
+    "hci_h4_raw": [
+     "02",
+     0,
+     1,
+     0,
+     1
+    ],
+    "hci_h4": {
+     "hci_h4.type": "0x02",
+     "hci_h4.direction": "0x00"
+    },
+    "bthci_acl": {
+     "bthci_acl.chandle": "0x0040",
+     "bthci_acl.src.bd_addr": "00:00:00:00:00:00"
+    },
+    "btl2cap": {
+     "btl2cap.length": "3",
+     "btl2cap.cid": "0x0004"
+    },
+    "btatt": {
+     "btatt.opcode": "0x02"
+    }
+   }
+  }
+ },
+ {
+  "_index": "packets-synthetic",
+  "_type": "doc",
+  "_score": null,
+  "_source": {
+   "layers": {
+    "frame_raw": [
+     "02402007000300040003f700",
+     0,
+     12,
+     0,
+     1
+    ],
+    "frame": {
+     "frame.time_epoch": "1700000000.087600000",
+     "frame.number": "10",
+     "frame.len": "12",
+     "frame.cap_len": "12",
+     "frame.protocols": "bluetooth:hci_h4:bthci_acl:btl2cap:btatt"
+    },
+    "bluetooth": {
+     "bluetooth.src": "controller",
+     "bluetooth.dst": "host"
+    },
+    "hci_h4_raw": [
+     "02",
+     0,
+     1,
+     0,
+     1
+    ],
+    "hci_h4": {
+     "hci_h4.type": "0x02",
+     "hci_h4.direction": "0x01"
+    },
+    "bthci_acl": {
+     "bthci_acl.chandle": "0x0040",
+     "bthci_acl.src.bd_addr": "C0:FF:EE:00:00:01"
+    },
+    "btl2cap": {
+     "btl2cap.length": "3",
+     "btl2cap.cid": "0x0004"
+    },
+    "btatt": {
+     "btatt.opcode": "0x03"
+    }
+   }
+  }
+ },
+ {
+  "_index": "packets-synthetic",
+  "_type": "doc",
+  "_score": null,
+  "_source": {
+   "layers": {
+    "frame_raw": [
+     "0240200700030004000a0300",
+     0,
+     12,
+     0,
+     1
+    ],
+    "frame": {
+     "frame.time_epoch": "1700000000.095100000",
+     "frame.number": "11",
+     "frame.len": "12",
+     "frame.cap_len": "12",
+     "frame.protocols": "bluetooth:hci_h4:bthci_acl:btl2cap:btatt"
+    },
+    "bluetooth": {
+     "bluetooth.src": "host",
+     "bluetooth.dst": "controller"
+    },
+    "hci_h4_raw": [
+     "02",
+     0,
+     1,
+     0,
+     1
+    ],
+    "hci_h4": {
+     "hci_h4.type": "0x02",
+     "hci_h4.direction": "0x00"
+    },
+    "bthci_acl": {
+     "bthci_acl.chandle": "0x0040",
+     "bthci_acl.src.bd_addr": "00:00:00:00:00:00"
+    },
+    "btl2cap": {
+     "btl2cap.length": "3",
+     "btl2cap.cid": "0x0004"
+    },
+    "btatt": {
+     "btatt.opcode": "0x0a"
+    }
+   }
+  }
+ },
+ {
+  "_index": "packets-synthetic",
+  "_type": "doc",
+  "_score": null,
+  "_source": {
+   "layers": {
+    "frame_raw": [
+     "0240200e000a0004000b53594e54482d50444d",
+     0,
+     19,
+     0,
+     1
+    ],
+    "frame": {
+     "frame.time_epoch": "1700000000.102600000",
+     "frame.number": "12",
+     "frame.len": "19",
+     "frame.cap_len": "19",
+     "frame.protocols": "bluetooth:hci_h4:bthci_acl:btl2cap:btatt"
+    },
+    "bluetooth": {
+     "bluetooth.src": "controller",
+     "bluetooth.dst": "host"
+    },
+    "hci_h4_raw": [
+     "02",
+     0,
+     1,
+     0,
+     1
+    ],
+    "hci_h4": {
+     "hci_h4.type": "0x02",
+     "hci_h4.direction": "0x01"
+    },
+    "bthci_acl": {
+     "bthci_acl.chandle": "0x0040",
+     "bthci_acl.src.bd_addr": "C0:FF:EE:00:00:01"
+    },
+    "btl2cap": {
+     "btl2cap.length": "10",
+     "btl2cap.cid": "0x0004"
+    },
+    "btatt": {
+     "btatt.opcode": "0x0b"
+    }
+   }
+  }
+ },
+ {
+  "_index": "packets-synthetic",
+  "_type": "doc",
+  "_score": null,
+  "_source": {
+   "layers": {
+    "frame_raw": [
+     "0240200b000700060001030001100707",
+     0,
+     16,
+     0,
+     1
+    ],
+    "frame": {
+     "frame.time_epoch": "1700000000.110100000",
+     "frame.number": "13",
+     "frame.len": "16",
+     "frame.cap_len": "16",
+     "frame.protocols": "bluetooth:hci_h4:bthci_acl:btl2cap"
+    },
+    "bluetooth": {
+     "bluetooth.src": "host",
+     "bluetooth.dst": "controller"
+    },
+    "hci_h4_raw": [
+     "02",
+     0,
+     1,
+     0,
+     1
+    ],
+    "hci_h4": {
+     "hci_h4.type": "0x02",
+     "hci_h4.direction": "0x00"
+    },
+    "bthci_acl": {
+     "bthci_acl.chandle": "0x0040",
+     "bthci_acl.src.bd_addr": "00:00:00:00:00:00"
+    },
+    "btl2cap": {
+     "btl2cap.length": "7",
+     "btl2cap.cid": "0x0006"
+    }
+   }
+  }
+ },
+ {
+  "_index": "packets-synthetic",
+  "_type": "doc",
+  "_score": null,
+  "_source": {
+   "layers": {
+    "frame_raw": [
+     "0240200600020006000505",
+     0,
+     11,
+     0,
+     1
+    ],
+    "frame": {
+     "frame.time_epoch": "1700000000.117600000",
+     "frame.number": "14",
+     "frame.len": "11",
+     "frame.cap_len": "11",
+     "frame.protocols": "bluetooth:hci_h4:bthci_acl:btl2cap"
+    },
+    "bluetooth": {
+     "bluetooth.src": "controller",
+     "bluetooth.dst": "host"
+    },
+    "hci_h4_raw": [
+     "02",
+     0,
+     1,
+     0,
+     1
+    ],
+    "hci_h4": {
+     "hci_h4.type": "0x02",
+     "hci_h4.direction": "0x01"
+    },
+    "bthci_acl": {
+     "bthci_acl.chandle": "0x0040",
+     "bthci_acl.src.bd_addr": "C0:FF:EE:00:00:01"
+    },
+    "btl2cap": {
+     "btl2cap.length": "2",
+     "btl2cap.cid": "0x0006"
+    }
+   }
+  }
+ },
+ {
+  "_index": "packets-synthetic",
+  "_type": "doc",
+  "_score": null,
+  "_source": {
+   "layers": {
+    "frame_raw": [
+     "0240200900050004001213000100",
+     0,
+     14,
+     0,
+     1
+    ],
+    "frame": {
+     "frame.time_epoch": "1700000000.125100000",
+     "frame.number": "15",
+     "frame.len": "14",
+     "frame.cap_len": "14",
+     "frame.protocols": "bluetooth:hci_h4:bthci_acl:btl2cap:btatt"
+    },
+    "bluetooth": {
+     "bluetooth.src": "host",
+     "bluetooth.dst": "controller"
+    },
+    "hci_h4_raw": [
+     "02",
+     0,
+     1,
+     0,
+     1
+    ],
+    "hci_h4": {
+     "hci_h4.type": "0x02",
+     "hci_h4.direction": "0x00"
+    },
+    "bthci_acl": {
+     "bthci_acl.chandle": "0x0040",
+     "bthci_acl.src.bd_addr": "00:00:00:00:00:00"
+    },
+    "btl2cap": {
+     "btl2cap.length": "5",
+     "btl2cap.cid": "0x0004"
+    },
+    "btatt": {
+     "btatt.opcode": "0x12",
+     "btatt.handle": "0x0013",
+     "btatt.value": "01:00",
+     "btatt.value_raw": [
+      "0100",
+      12,
+      2,
+      0,
+      30
+     ]
+    }
+   }
+  }
+ },
+ {
+  "_index": "packets-synthetic",
+  "_type": "doc",
+  "_score": null,
+  "_source": {
+   "layers": {
+    "frame_raw": [
+     "02402005000100040013",
+     0,
+     10,
+     0,
+     1
+    ],
+    "frame": {
+     "frame.time_epoch": "1700000000.132600000",
+     "frame.number": "16",
+     "frame.len": "10",
+     "frame.cap_len": "10",
+     "frame.protocols": "bluetooth:hci_h4:bthci_acl:btl2cap:btatt"
+    },
+    "bluetooth": {
+     "bluetooth.src": "controller",
+     "bluetooth.dst": "host"
+    },
+    "hci_h4_raw": [
+     "02",
+     0,
+     1,
+     0,
+     1
+    ],
+    "hci_h4": {
+     "hci_h4.type": "0x02",
+     "hci_h4.direction": "0x01"
+    },
+    "bthci_acl": {
+     "bthci_acl.chandle": "0x0040",
+     "bthci_acl.src.bd_addr": "C0:FF:EE:00:00:01"
+    },
+    "btl2cap": {
+     "btl2cap.length": "1",
+     "btl2cap.cid": "0x0004"
+    },
+    "btatt": {
+     "btatt.opcode": "0x13"
+    }
+   }
+  }
+ },
+ {
+  "_index": "packets-synthetic",
+  "_type": "doc",
+  "_score": null,
+  "_source": {
+   "layers": {
+    "frame_raw": [
+     "02402033002f0004001b1200a55a000099a72d56b5736b6b9eb6dd76ebdb7af75f6eedf5eeeedeeddddbbb75ebb6e7adb5b6766ce6acd656",
+     0,
+     56,
+     0,
+     1
+    ],
+    "frame": {
+     "frame.time_epoch": "1700000000.132875942",
+     "frame.number": "17",
+     "frame.len": "56",
+     "frame.cap_len": "56",
+     "frame.protocols": "bluetooth:hci_h4:bthci_acl:btl2cap:btatt"
+    },
+    "bluetooth": {
+     "bluetooth.src": "controller",
+     "bluetooth.dst": "host"
+    },
+    "hci_h4_raw": [
+     "02",
+     0,
+     1,
+     0,
+     1
+    ],
+    "hci_h4": {
+     "hci_h4.type": "0x02",
+     "hci_h4.direction": "0x01"
+    },
+    "bthci_acl": {
+     "bthci_acl.chandle": "0x0040",
+     "bthci_acl.src.bd_addr": "C0:FF:EE:00:00:01"
+    },
+    "btl2cap": {
+     "btl2cap.length": "47",
+     "btl2cap.cid": "0x0004"
+    },
+    "btatt": {
+     "btatt.opcode": "0x1b",
+     "btatt.handle": "0x0012",
+     "btatt.value": "a5:5a:00:00:99:a7:2d:56:b5:73:6b:6b:9e:b6:dd:76:eb:db:7a:f7:5f:6e:ed:f5:ee:ee:de:ed:dd:db:bb:75:eb:b6:e7:ad:b5:b6:76:6c:e6:ac:d6:56",
+     "btatt.value_raw": [
+      "a55a000099a72d56b5736b6b9eb6dd76ebdb7af75f6eedf5eeeedeeddddbbb75ebb6e7adb5b6766ce6acd656",
+      12,
+      44,
+      0,
+      30
+     ]
+    }
+   }
+  }
+ },
+ {
+  "_index": "packets-synthetic",
+  "_type": "doc",
+  "_score": null,
+  "_source": {
+   "layers": {
+    "frame_raw": [
+     "02402033002f0004001b1200a55a010059554aa54a5454928a452249122448508910a091110a0a0c0c142850a248a2918631318c99331a99",
+     0,
+     56,
+     0,
+     1
+    ],
+    "frame": {
+     "frame.time_epoch": "1700000000.133176903",
+     "frame.number": "18",
+     "frame.len": "56",
+     "frame.cap_len": "56",
+     "frame.protocols": "bluetooth:hci_h4:bthci_acl:btl2cap:btatt"
+    },
+    "bluetooth": {
+     "bluetooth.src": "controller",
+     "bluetooth.dst": "host"
+    },
+    "hci_h4_raw": [
+     "02",
+     0,
+     1,
+     0,
+     1
+    ],
+    "hci_h4": {
+     "hci_h4.type": "0x02",
+     "hci_h4.direction": "0x01"
+    },
+    "bthci_acl": {
+     "bthci_acl.chandle": "0x0040",
+     "bthci_acl.src.bd_addr": "C0:FF:EE:00:00:01"
+    },
+    "btl2cap": {
+     "btl2cap.length": "47",
+     "btl2cap.cid": "0x0004"
+    },
+    "btatt": {
+     "btatt.opcode": "0x1b",
+     "btatt.handle": "0x0012",
+     "btatt.value": "a5:5a:01:00:59:55:4a:a5:4a:54:54:92:8a:45:22:49:12:24:48:50:89:10:a0:91:11:0a:0a:0c:0c:14:28:50:a2:48:a2:91:86:31:31:8c:99:33:1a:99",
+     "btatt.value_raw": [
+      "a55a010059554aa54a5454928a452249122448508910a091110a0a0c0c142850a248a2918631318c99331a99",
+      12,
+      44,
+      0,
+      30
+     ]
+    }
+   }
+  }
+ },
+ {
+  "_index": "packets-synthetic",
+  "_type": "doc",
+  "_score": null,
+  "_source": {
+   "layers": {
+    "frame_raw": [
+     "02402033002f0004001b1200a55a020099aab359cdab6b6cf5b6e7ceedbbb76f6eeeeeedf5eeededebe7d776dd79eb73ce79b57356b35559",
+     0,
+     56,
+     0,
+     1
+    ],
+    "frame": {
+     "frame.time_epoch": "1700000000.133488016",
+     "frame.number": "19",
+     "frame.len": "56",
+     "frame.cap_len": "56",
+     "frame.protocols": "bluetooth:hci_h4:bthci_acl:btl2cap:btatt"
+    },
+    "bluetooth": {
+     "bluetooth.src": "controller",
+     "bluetooth.dst": "host"
+    },
+    "hci_h4_raw": [
+     "02",
+     0,
+     1,
+     0,
+     1
+    ],
+    "hci_h4": {
+     "hci_h4.type": "0x02",
+     "hci_h4.direction": "0x01"
+    },
+    "bthci_acl": {
+     "bthci_acl.chandle": "0x0040",
+     "bthci_acl.src.bd_addr": "C0:FF:EE:00:00:01"
+    },
+    "btl2cap": {
+     "btl2cap.length": "47",
+     "btl2cap.cid": "0x0004"
+    },
+    "btatt": {
+     "btatt.opcode": "0x1b",
+     "btatt.handle": "0x0012",
+     "btatt.value": "a5:5a:02:00:99:aa:b3:59:cd:ab:6b:6c:f5:b6:e7:ce:ed:bb:b7:6f:6e:ee:ee:ed:f5:ee:ed:ed:eb:e7:d7:76:dd:79:eb:73:ce:79:b5:73:56:b3:55:59",
+     "btatt.value_raw": [
+      "a55a020099aab359cdab6b6cf5b6e7ceedbbb76f6eeeeeedf5eeededebe7d776dd79eb73ce79b57356b35559",
+      12,
+      44,
+      0,
+      30
+     ]
+    }
+   }
+  }
+ },
+ {
+  "_index": "packets-synthetic",
+  "_type": "doc",
+  "_score": null,
+  "_source": {
+   "layers": {
+    "frame_raw": [
+     "02402033002f0004001b1200a55a0300658e2c68d18c62928c28a2860a428488909110a091111111214244891249145231494a52a54ca9a6",
+     0,
+     56,
+     0,
+     1
+    ],
+    "frame": {
+     "frame.time_epoch": "1700000000.133790305",
+     "frame.number": "20",
+     "frame.len": "56",
+     "frame.cap_len": "56",
+     "frame.protocols": "bluetooth:hci_h4:bthci_acl:btl2cap:btatt"
+    },
+    "bluetooth": {
+     "bluetooth.src": "controller",
+     "bluetooth.dst": "host"
+    },
+    "hci_h4_raw": [
+     "02",
+     0,
+     1,
+     0,
+     1
+    ],
+    "hci_h4": {
+     "hci_h4.type": "0x02",
+     "hci_h4.direction": "0x01"
+    },
+    "bthci_acl": {
+     "bthci_acl.chandle": "0x0040",
+     "bthci_acl.src.bd_addr": "C0:FF:EE:00:00:01"
+    },
+    "btl2cap": {
+     "btl2cap.length": "47",
+     "btl2cap.cid": "0x0004"
+    },
+    "btatt": {
+     "btatt.opcode": "0x1b",
+     "btatt.handle": "0x0012",
+     "btatt.value": "a5:5a:03:00:65:8e:2c:68:d1:8c:62:92:8c:28:a2:86:0a:42:84:88:90:91:10:a0:91:11:11:11:21:42:44:89:12:49:14:52:31:49:4a:52:a5:4c:a9:a6",
+     "btatt.value_raw": [
+      "a55a0300658e2c68d18c62928c28a2860a428488909110a091111111214244891249145231494a52a54ca9a6",
+      12,
+      44,
+      0,
+      30
+     ]
+    }
+   }
+  }
+ },
+ {
+  "_index": "packets-synthetic",
+  "_type": "doc",
+  "_score": null,
+  "_source": {
+   "layers": {
+    "frame_raw": [
+     "02402033002f0004001b1200a55a0400666acce6b3aceced6e79ebaf5dd7b776f5f5f5eeeedf3f5edddbbaf6ddb6dbadaeb5b5ab59cb5565",
+     0,
+     56,
+     0,
+     1
+    ],
+    "frame": {
+     "frame.time_epoch": "1700000000.134103261",
+     "frame.number": "21",
+     "frame.len": "56",
+     "frame.cap_len": "56",
+     "frame.protocols": "bluetooth:hci_h4:bthci_acl:btl2cap:btatt"
+    },
+    "bluetooth": {
+     "bluetooth.src": "controller",
+     "bluetooth.dst": "host"
+    },
+    "hci_h4_raw": [
+     "02",
+     0,
+     1,
+     0,
+     1
+    ],
+    "hci_h4": {
+     "hci_h4.type": "0x02",
+     "hci_h4.direction": "0x01"
+    },
+    "bthci_acl": {
+     "bthci_acl.chandle": "0x0040",
+     "bthci_acl.src.bd_addr": "C0:FF:EE:00:00:01"
+    },
+    "btl2cap": {
+     "btl2cap.length": "47",
+     "btl2cap.cid": "0x0004"
+    },
+    "btatt": {
+     "btatt.opcode": "0x1b",
+     "btatt.handle": "0x0012",
+     "btatt.value": "a5:5a:04:00:66:6a:cc:e6:b3:ac:ec:ed:6e:79:eb:af:5d:d7:b7:76:f5:f5:f5:ee:ee:df:3f:5e:dd:db:ba:f6:dd:b6:db:ad:ae:b5:b5:ab:59:cb:55:65",
+     "btatt.value_raw": [
+      "a55a0400666acce6b3aceced6e79ebaf5dd7b776f5f5f5eeeedf3f5edddbbaf6ddb6dbadaeb5b5ab59cb5565",
+      12,
+      44,
+      0,
+      30
+     ]
+    }
+   }
+  }
+ },
+ {
+  "_index": "packets-synthetic",
+  "_type": "doc",
+  "_score": null,
+  "_source": {
+   "layers": {
+    "frame_raw": [
+     "02402033002f0004001b1200a55a0500965532993252946251851448a1444489090a09110a091112122244891430a28a494986546632aa66",
+     0,
+     56,
+     0,
+     1
+    ],
+    "frame": {
+     "frame.time_epoch": "1700000000.134446957",
+     "frame.number": "22",
+     "frame.len": "56",
+     "frame.cap_len": "56",
+     "frame.protocols": "bluetooth:hci_h4:bthci_acl:btl2cap:btatt"
+    },
+    "bluetooth": {
+     "bluetooth.src": "controller",
+     "bluetooth.dst": "host"
+    },
+    "hci_h4_raw": [
+     "02",
+     0,
+     1,
+     0,
+     1
+    ],
+    "hci_h4": {
+     "hci_h4.type": "0x02",
+     "hci_h4.direction": "0x01"
+    },
+    "bthci_acl": {
+     "bthci_acl.chandle": "0x0040",
+     "bthci_acl.src.bd_addr": "C0:FF:EE:00:00:01"
+    },
+    "btl2cap": {
+     "btl2cap.length": "47",
+     "btl2cap.cid": "0x0004"
+    },
+    "btatt": {
+     "btatt.opcode": "0x1b",
+     "btatt.handle": "0x0012",
+     "btatt.value": "a5:5a:05:00:96:55:32:99:32:52:94:62:51:85:14:48:a1:44:44:89:09:0a:09:11:0a:09:11:12:12:22:44:89:14:30:a2:8a:49:49:86:54:66:32:aa:66",
+     "btatt.value_raw": [
+      "a55a0500965532993252946251851448a1444489090a09110a091112122244891430a28a494986546632aa66",
+      12,
+      44,
+      0,
+      30
+     ]
+    }
+   }
+  }
+ },
+ {
+  "_index": "packets-synthetic",
+  "_type": "doc",
+  "_score": null,
+  "_source": {
+   "layers": {
+    "frame_raw": [
+     "02402033002f0004001b1200a55a060099a72d56b5736b6b9eb6dd76ebdb7af75f6eedf5eeeedeeddddbcfb5ebb6e7adb5b6ae6ce6acd656",
+     0,
+     56,
+     0,
+     1
+    ],
+    "frame": {
+     "frame.time_epoch": "1700000000.140124774",
+     "frame.number": "23",
+     "frame.len": "56",
+     "frame.cap_len": "56",
+     "frame.protocols": "bluetooth:hci_h4:bthci_acl:btl2cap:btatt"
+    },
+    "bluetooth": {
+     "bluetooth.src": "controller",
+     "bluetooth.dst": "host"
+    },
+    "hci_h4_raw": [
+     "02",
+     0,
+     1,
+     0,
+     1
+    ],
+    "hci_h4": {
+     "hci_h4.type": "0x02",
+     "hci_h4.direction": "0x01"
+    },
+    "bthci_acl": {
+     "bthci_acl.chandle": "0x0040",
+     "bthci_acl.src.bd_addr": "C0:FF:EE:00:00:01"
+    },
+    "btl2cap": {
+     "btl2cap.length": "47",
+     "btl2cap.cid": "0x0004"
+    },
+    "btatt": {
+     "btatt.opcode": "0x1b",
+     "btatt.handle": "0x0012",
+     "btatt.value": "a5:5a:06:00:99:a7:2d:56:b5:73:6b:6b:9e:b6:dd:76:eb:db:7a:f7:5f:6e:ed:f5:ee:ee:de:ed:dd:db:cf:b5:eb:b6:e7:ad:b5:b6:ae:6c:e6:ac:d6:56",
+     "btatt.value_raw": [
+      "a55a060099a72d56b5736b6b9eb6dd76ebdb7af75f6eedf5eeeedeeddddbcfb5ebb6e7adb5b6ae6ce6acd656",
+      12,
+      44,
+      0,
+      30
+     ]
+    }
+   }
+  }
+ },
+ {
+  "_index": "packets-synthetic",
+  "_type": "doc",
+  "_score": null,
+  "_source": {
+   "layers": {
+    "frame_raw": [
+     "02402033002f0004001b1200a55a070059554aa54a5454928a452249122448508a08a091110a0a0c0c142850a248a2918631318c994b1a99",
+     0,
+     56,
+     0,
+     1
+    ],
+    "frame": {
+     "frame.time_epoch": "1700000000.140438956",
+     "frame.number": "24",
+     "frame.len": "56",
+     "frame.cap_len": "56",
+     "frame.protocols": "bluetooth:hci_h4:bthci_acl:btl2cap:btatt"
+    },
+    "bluetooth": {
+     "bluetooth.src": "controller",
+     "bluetooth.dst": "host"
+    },
+    "hci_h4_raw": [
+     "02",
+     0,
+     1,
+     0,
+     1
+    ],
+    "hci_h4": {
+     "hci_h4.type": "0x02",
+     "hci_h4.direction": "0x01"
+    },
+    "bthci_acl": {
+     "bthci_acl.chandle": "0x0040",
+     "bthci_acl.src.bd_addr": "C0:FF:EE:00:00:01"
+    },
+    "btl2cap": {
+     "btl2cap.length": "47",
+     "btl2cap.cid": "0x0004"
+    },
+    "btatt": {
+     "btatt.opcode": "0x1b",
+     "btatt.handle": "0x0012",
+     "btatt.value": "a5:5a:07:00:59:55:4a:a5:4a:54:54:92:8a:45:22:49:12:24:48:50:8a:08:a0:91:11:0a:0a:0c:0c:14:28:50:a2:48:a2:91:86:31:31:8c:99:4b:1a:99",
+     "btatt.value_raw": [
+      "a55a070059554aa54a5454928a452249122448508a08a091110a0a0c0c142850a248a2918631318c994b1a99",
+      12,
+      44,
+      0,
+      30
+     ]
+    }
+   }
+  }
+ },
+ {
+  "_index": "packets-synthetic",
+  "_type": "doc",
+  "_score": null,
+  "_source": {
+   "layers": {
+    "frame_raw": [
+     "02402033002f0004001b1200a55a080099aab359cdab6b6cf5b6e7ceedbbb76f6eeeeeedf5eeededebe7d776dd79eb73ce79b57356b35559",
+     0,
+     56,
+     0,
+     1
+    ],
+    "frame": {
+     "frame.time_epoch": "1700000000.140713963",
+     "frame.number": "25",
+     "frame.len": "56",
+     "frame.cap_len": "56",
+     "frame.protocols": "bluetooth:hci_h4:bthci_acl:btl2cap:btatt"
+    },
+    "bluetooth": {
+     "bluetooth.src": "controller",
+     "bluetooth.dst": "host"
+    },
+    "hci_h4_raw": [
+     "02",
+     0,
+     1,
+     0,
+     1
+    ],
+    "hci_h4": {
+     "hci_h4.type": "0x02",
+     "hci_h4.direction": "0x01"
+    },
+    "bthci_acl": {
+     "bthci_acl.chandle": "0x0040",
+     "bthci_acl.src.bd_addr": "C0:FF:EE:00:00:01"
+    },
+    "btl2cap": {
+     "btl2cap.length": "47",
+     "btl2cap.cid": "0x0004"
+    },
+    "btatt": {
+     "btatt.opcode": "0x1b",
+     "btatt.handle": "0x0012",
+     "btatt.value": "a5:5a:08:00:99:aa:b3:59:cd:ab:6b:6c:f5:b6:e7:ce:ed:bb:b7:6f:6e:ee:ee:ed:f5:ee:ed:ed:eb:e7:d7:76:dd:79:eb:73:ce:79:b5:73:56:b3:55:59",
+     "btatt.value_raw": [
+      "a55a080099aab359cdab6b6cf5b6e7ceedbbb76f6eeeeeedf5eeededebe7d776dd79eb73ce79b57356b35559",
+      12,
+      44,
+      0,
+      30
+     ]
+    }
+   }
+  }
+ },
+ {
+  "_index": "packets-synthetic",
+  "_type": "doc",
+  "_score": null,
+  "_source": {
+   "layers": {
+    "frame_raw": [
+     "02402033002f0004001b1200a55a0900658e2c68d18c62928c28a2860a428488909110a091111111214244891249145249494a52a54ca9a6",
+     0,
+     56,
+     0,
+     1
+    ],
+    "frame": {
+     "frame.time_epoch": "1700000000.141019119",
+     "frame.number": "26",
+     "frame.len": "56",
+     "frame.cap_len": "56",
+     "frame.protocols": "bluetooth:hci_h4:bthci_acl:btl2cap:btatt"
+    },
+    "bluetooth": {
+     "bluetooth.src": "controller",
+     "bluetooth.dst": "host"
+    },
+    "hci_h4_raw": [
+     "02",
+     0,
+     1,
+     0,
+     1
+    ],
+    "hci_h4": {
+     "hci_h4.type": "0x02",
+     "hci_h4.direction": "0x01"
+    },
+    "bthci_acl": {
+     "bthci_acl.chandle": "0x0040",
+     "bthci_acl.src.bd_addr": "C0:FF:EE:00:00:01"
+    },
+    "btl2cap": {
+     "btl2cap.length": "47",
+     "btl2cap.cid": "0x0004"
+    },
+    "btatt": {
+     "btatt.opcode": "0x1b",
+     "btatt.handle": "0x0012",
+     "btatt.value": "a5:5a:09:00:65:8e:2c:68:d1:8c:62:92:8c:28:a2:86:0a:42:84:88:90:91:10:a0:91:11:11:11:21:42:44:89:12:49:14:52:49:49:4a:52:a5:4c:a9:a6",
+     "btatt.value_raw": [
+      "a55a0900658e2c68d18c62928c28a2860a428488909110a091111111214244891249145249494a52a54ca9a6",
+      12,
+      44,
+      0,
+      30
+     ]
+    }
+   }
+  }
+ },
+ {
+  "_index": "packets-synthetic",
+  "_type": "doc",
+  "_score": null,
+  "_source": {
+   "layers": {
+    "frame_raw": [
+     "02402033002f0004001b1200a55a0a00666acce6b3aceced6e79ebaf5dd7b776f5f5f5eeeedf3f5edddbbaf6ddb6dbadaeb5b5ab59cb5565",
+     0,
+     56,
+     0,
+     1
+    ],
+    "frame": {
+     "frame.time_epoch": "1700000000.141311432",
+     "frame.number": "27",
+     "frame.len": "56",
+     "frame.cap_len": "56",
+     "frame.protocols": "bluetooth:hci_h4:bthci_acl:btl2cap:btatt"
+    },
+    "bluetooth": {
+     "bluetooth.src": "controller",
+     "bluetooth.dst": "host"
+    },
+    "hci_h4_raw": [
+     "02",
+     0,
+     1,
+     0,
+     1
+    ],
+    "hci_h4": {
+     "hci_h4.type": "0x02",
+     "hci_h4.direction": "0x01"
+    },
+    "bthci_acl": {
+     "bthci_acl.chandle": "0x0040",
+     "bthci_acl.src.bd_addr": "C0:FF:EE:00:00:01"
+    },
+    "btl2cap": {
+     "btl2cap.length": "47",
+     "btl2cap.cid": "0x0004"
+    },
+    "btatt": {
+     "btatt.opcode": "0x1b",
+     "btatt.handle": "0x0012",
+     "btatt.value": "a5:5a:0a:00:66:6a:cc:e6:b3:ac:ec:ed:6e:79:eb:af:5d:d7:b7:76:f5:f5:f5:ee:ee:df:3f:5e:dd:db:ba:f6:dd:b6:db:ad:ae:b5:b5:ab:59:cb:55:65",
+     "btatt.value_raw": [
+      "a55a0a00666acce6b3aceced6e79ebaf5dd7b776f5f5f5eeeedf3f5edddbbaf6ddb6dbadaeb5b5ab59cb5565",
+      12,
+      44,
+      0,
+      30
+     ]
+    }
+   }
+  }
+ },
+ {
+  "_index": "packets-synthetic",
+  "_type": "doc",
+  "_score": null,
+  "_source": {
+   "layers": {
+    "frame_raw": [
+     "02402033002f0004001b1200a55a0b00965532993252946251851448a1444489090a09110a091112122244891430a28a494986546632aa69",
+     0,
+     56,
+     0,
+     1
+    ],
+    "frame": {
+     "frame.time_epoch": "1700000000.141631288",
+     "frame.number": "28",
+     "frame.len": "56",
+     "frame.cap_len": "56",
+     "frame.protocols": "bluetooth:hci_h4:bthci_acl:btl2cap:btatt"
+    },
+    "bluetooth": {
+     "bluetooth.src": "controller",
+     "bluetooth.dst": "host"
+    },
+    "hci_h4_raw": [
+     "02",
+     0,
+     1,
+     0,
+     1
+    ],
+    "hci_h4": {
+     "hci_h4.type": "0x02",
+     "hci_h4.direction": "0x01"
+    },
+    "bthci_acl": {
+     "bthci_acl.chandle": "0x0040",
+     "bthci_acl.src.bd_addr": "C0:FF:EE:00:00:01"
+    },
+    "btl2cap": {
+     "btl2cap.length": "47",
+     "btl2cap.cid": "0x0004"
+    },
+    "btatt": {
+     "btatt.opcode": "0x1b",
+     "btatt.handle": "0x0012",
+     "btatt.value": "a5:5a:0b:00:96:55:32:99:32:52:94:62:51:85:14:48:a1:44:44:89:09:0a:09:11:0a:09:11:12:12:22:44:89:14:30:a2:8a:49:49:86:54:66:32:aa:69",
+     "btatt.value_raw": [
+      "a55a0b00965532993252946251851448a1444489090a09110a091112122244891430a28a494986546632aa69",
+      12,
+      44,
+      0,
+      30
+     ]
+    }
+   }
+  }
+ },
+ {
+  "_index": "packets-synthetic",
+  "_type": "doc",
+  "_score": null,
+  "_source": {
+   "layers": {
+    "frame_raw": [
+     "02402033002f0004001b1200a55a0c0099a72d56b5736b6b9eb6dd76ebdb7af75f6eedf5eeeedeeddddbcfb5ebb6e7adb5b6ae6ce6acd656",
+     0,
+     56,
+     0,
+     1
+    ],
+    "frame": {
+     "frame.time_epoch": "1700000000.147318383",
+     "frame.number": "29",
+     "frame.len": "56",
+     "frame.cap_len": "56",
+     "frame.protocols": "bluetooth:hci_h4:bthci_acl:btl2cap:btatt"
+    },
+    "bluetooth": {
+     "bluetooth.src": "controller",
+     "bluetooth.dst": "host"
+    },
+    "hci_h4_raw": [
+     "02",
+     0,
+     1,
+     0,
+     1
+    ],
+    "hci_h4": {
+     "hci_h4.type": "0x02",
+     "hci_h4.direction": "0x01"
+    },
+    "bthci_acl": {
+     "bthci_acl.chandle": "0x0040",
+     "bthci_acl.src.bd_addr": "C0:FF:EE:00:00:01"
+    },
+    "btl2cap": {
+     "btl2cap.length": "47",
+     "btl2cap.cid": "0x0004"
+    },
+    "btatt": {
+     "btatt.opcode": "0x1b",
+     "btatt.handle": "0x0012",
+     "btatt.value": "a5:5a:0c:00:99:a7:2d:56:b5:73:6b:6b:9e:b6:dd:76:eb:db:7a:f7:5f:6e:ed:f5:ee:ee:de:ed:dd:db:cf:b5:eb:b6:e7:ad:b5:b6:ae:6c:e6:ac:d6:56",
+     "btatt.value_raw": [
+      "a55a0c0099a72d56b5736b6b9eb6dd76ebdb7af75f6eedf5eeeedeeddddbcfb5ebb6e7adb5b6ae6ce6acd656",
+      12,
+      44,
+      0,
+      30
+     ]
+    }
+   }
+  }
+ },
+ {
+  "_index": "packets-synthetic",
+  "_type": "doc",
+  "_score": null,
+  "_source": {
+   "layers": {
+    "frame_raw": [
+     "02402033002f0004001b1200a55a0d0059554aa54a5462928a452249122448508a08a091110a0a0c0c142850a248a2918631318c994b1a99",
+     0,
+     56,
+     0,
+     1
+    ],
+    "frame": {
+     "frame.time_epoch": "1700000000.147626175",
+     "frame.number": "30",
+     "frame.len": "56",
+     "frame.cap_len": "56",
+     "frame.protocols": "bluetooth:hci_h4:bthci_acl:btl2cap:btatt"
+    },
+    "bluetooth": {
+     "bluetooth.src": "controller",
+     "bluetooth.dst": "host"
+    },
+    "hci_h4_raw": [
+     "02",
+     0,
+     1,
+     0,
+     1
+    ],
+    "hci_h4": {
+     "hci_h4.type": "0x02",
+     "hci_h4.direction": "0x01"
+    },
+    "bthci_acl": {
+     "bthci_acl.chandle": "0x0040",
+     "bthci_acl.src.bd_addr": "C0:FF:EE:00:00:01"
+    },
+    "btl2cap": {
+     "btl2cap.length": "47",
+     "btl2cap.cid": "0x0004"
+    },
+    "btatt": {
+     "btatt.opcode": "0x1b",
+     "btatt.handle": "0x0012",
+     "btatt.value": "a5:5a:0d:00:59:55:4a:a5:4a:54:62:92:8a:45:22:49:12:24:48:50:8a:08:a0:91:11:0a:0a:0c:0c:14:28:50:a2:48:a2:91:86:31:31:8c:99:4b:1a:99",
+     "btatt.value_raw": [
+      "a55a0d0059554aa54a5462928a452249122448508a08a091110a0a0c0c142850a248a2918631318c994b1a99",
+      12,
+      44,
+      0,
+      30
+     ]
+    }
+   }
+  }
+ },
+ {
+  "_index": "packets-synthetic",
+  "_type": "doc",
+  "_score": null,
+  "_source": {
+   "layers": {
+    "frame_raw": [
+     "02402033002f0004001b1200a55a0e0099aab359cdab6b6cf5b6e7ceedbbb76f6eeeeeedf5eeededebe7d776dd79eb73ce79b57356b35559",
+     0,
+     56,
+     0,
+     1
+    ],
+    "frame": {
+     "frame.time_epoch": "1700000000.147907197",
+     "frame.number": "31",
+     "frame.len": "56",
+     "frame.cap_len": "56",
+     "frame.protocols": "bluetooth:hci_h4:bthci_acl:btl2cap:btatt"
+    },
+    "bluetooth": {
+     "bluetooth.src": "controller",
+     "bluetooth.dst": "host"
+    },
+    "hci_h4_raw": [
+     "02",
+     0,
+     1,
+     0,
+     1
+    ],
+    "hci_h4": {
+     "hci_h4.type": "0x02",
+     "hci_h4.direction": "0x01"
+    },
+    "bthci_acl": {
+     "bthci_acl.chandle": "0x0040",
+     "bthci_acl.src.bd_addr": "C0:FF:EE:00:00:01"
+    },
+    "btl2cap": {
+     "btl2cap.length": "47",
+     "btl2cap.cid": "0x0004"
+    },
+    "btatt": {
+     "btatt.opcode": "0x1b",
+     "btatt.handle": "0x0012",
+     "btatt.value": "a5:5a:0e:00:99:aa:b3:59:cd:ab:6b:6c:f5:b6:e7:ce:ed:bb:b7:6f:6e:ee:ee:ed:f5:ee:ed:ed:eb:e7:d7:76:dd:79:eb:73:ce:79:b5:73:56:b3:55:59",
+     "btatt.value_raw": [
+      "a55a0e0099aab359cdab6b6cf5b6e7ceedbbb76f6eeeeeedf5eeededebe7d776dd79eb73ce79b57356b35559",
+      12,
+      44,
+      0,
+      30
+     ]
+    }
+   }
+  }
+ },
+ {
+  "_index": "packets-synthetic",
+  "_type": "doc",
+  "_score": null,
+  "_source": {
+   "layers": {
+    "frame_raw": [
+     "02402033002f0004001b1200a55a0f00658e2c68d18c62928c28a2860a42848890a090a091111111214244891285145249494a52a54ca9a6",
+     0,
+     56,
+     0,
+     1
+    ],
+    "frame": {
+     "frame.time_epoch": "1700000000.148174809",
+     "frame.number": "32",
+     "frame.len": "56",
+     "frame.cap_len": "56",
+     "frame.protocols": "bluetooth:hci_h4:bthci_acl:btl2cap:btatt"
+    },
+    "bluetooth": {
+     "bluetooth.src": "controller",
+     "bluetooth.dst": "host"
+    },
+    "hci_h4_raw": [
+     "02",
+     0,
+     1,
+     0,
+     1
+    ],
+    "hci_h4": {
+     "hci_h4.type": "0x02",
+     "hci_h4.direction": "0x01"
+    },
+    "bthci_acl": {
+     "bthci_acl.chandle": "0x0040",
+     "bthci_acl.src.bd_addr": "C0:FF:EE:00:00:01"
+    },
+    "btl2cap": {
+     "btl2cap.length": "47",
+     "btl2cap.cid": "0x0004"
+    },
+    "btatt": {
+     "btatt.opcode": "0x1b",
+     "btatt.handle": "0x0012",
+     "btatt.value": "a5:5a:0f:00:65:8e:2c:68:d1:8c:62:92:8c:28:a2:86:0a:42:84:88:90:a0:90:a0:91:11:11:11:21:42:44:89:12:85:14:52:49:49:4a:52:a5:4c:a9:a6",
+     "btatt.value_raw": [
+      "a55a0f00658e2c68d18c62928c28a2860a42848890a090a091111111214244891285145249494a52a54ca9a6",
+      12,
+      44,
+      0,
+      30
+     ]
+    }
+   }
+  }
+ },
+ {
+  "_index": "packets-synthetic",
+  "_type": "doc",
+  "_score": null,
+  "_source": {
+   "layers": {
+    "frame_raw": [
+     "02402033002f0004001b1200a55a1000666acce6b3aceced6e79ebaf5dd7b776f5f5f5eeeedf3f5edddbbaf6ddb6dcf5aeb5cdab59cb5565",
+     0,
+     56,
+     0,
+     1
+    ],
+    "frame": {
+     "frame.time_epoch": "1700000000.148481330",
+     "frame.number": "33",
+     "frame.len": "56",
+     "frame.cap_len": "56",
+     "frame.protocols": "bluetooth:hci_h4:bthci_acl:btl2cap:btatt"
+    },
+    "bluetooth": {
+     "bluetooth.src": "controller",
+     "bluetooth.dst": "host"
+    },
+    "hci_h4_raw": [
+     "02",
+     0,
+     1,
+     0,
+     1
+    ],
+    "hci_h4": {
+     "hci_h4.type": "0x02",
+     "hci_h4.direction": "0x01"
+    },
+    "bthci_acl": {
+     "bthci_acl.chandle": "0x0040",
+     "bthci_acl.src.bd_addr": "C0:FF:EE:00:00:01"
+    },
+    "btl2cap": {
+     "btl2cap.length": "47",
+     "btl2cap.cid": "0x0004"
+    },
+    "btatt": {
+     "btatt.opcode": "0x1b",
+     "btatt.handle": "0x0012",
+     "btatt.value": "a5:5a:10:00:66:6a:cc:e6:b3:ac:ec:ed:6e:79:eb:af:5d:d7:b7:76:f5:f5:f5:ee:ee:df:3f:5e:dd:db:ba:f6:dd:b6:dc:f5:ae:b5:cd:ab:59:cb:55:65",
+     "btatt.value_raw": [
+      "a55a1000666acce6b3aceced6e79ebaf5dd7b776f5f5f5eeeedf3f5edddbbaf6ddb6dcf5aeb5cdab59cb5565",
+      12,
+      44,
+      0,
+      30
+     ]
+    }
+   }
+  }
+ },
+ {
+  "_index": "packets-synthetic",
+  "_type": "doc",
+  "_score": null,
+  "_source": {
+   "layers": {
+    "frame_raw": [
+     "02402033002f0004001b1200a55a1100965532993252946251851448a1444489090a09110a091112122244891430a28a4949865468d2aa69",
+     0,
+     56,
+     0,
+     1
+    ],
+    "frame": {
+     "frame.time_epoch": "1700000000.148807329",
+     "frame.number": "34",
+     "frame.len": "56",
+     "frame.cap_len": "56",
+     "frame.protocols": "bluetooth:hci_h4:bthci_acl:btl2cap:btatt"
+    },
+    "bluetooth": {
+     "bluetooth.src": "controller",
+     "bluetooth.dst": "host"
+    },
+    "hci_h4_raw": [
+     "02",
+     0,
+     1,
+     0,
+     1
+    ],
+    "hci_h4": {
+     "hci_h4.type": "0x02",
+     "hci_h4.direction": "0x01"
+    },
+    "bthci_acl": {
+     "bthci_acl.chandle": "0x0040",
+     "bthci_acl.src.bd_addr": "C0:FF:EE:00:00:01"
+    },
+    "btl2cap": {
+     "btl2cap.length": "47",
+     "btl2cap.cid": "0x0004"
+    },
+    "btatt": {
+     "btatt.opcode": "0x1b",
+     "btatt.handle": "0x0012",
+     "btatt.value": "a5:5a:11:00:96:55:32:99:32:52:94:62:51:85:14:48:a1:44:44:89:09:0a:09:11:0a:09:11:12:12:22:44:89:14:30:a2:8a:49:49:86:54:68:d2:aa:69",
+     "btatt.value_raw": [
+      "a55a1100965532993252946251851448a1444489090a09110a091112122244891430a28a4949865468d2aa69",
+      12,
+      44,
+      0,
+      30
+     ]
+    }
+   }
+  }
+ },
+ {
+  "_index": "packets-synthetic",
+  "_type": "doc",
+  "_score": null,
+  "_source": {
+   "layers": {
+    "frame_raw": [
+     "02402033002f0004001b1200a55a120099a72d56b5736b6b9eb6dd76ebdb7af75f6eedf5eeeedeeddddbcfb5ebb6e7adb5ceae6ce6acd8e6",
+     0,
+     56,
+     0,
+     1
+    ],
+    "frame": {
+     "frame.time_epoch": "1700000000.154515131",
+     "frame.number": "35",
+     "frame.len": "56",
+     "frame.cap_len": "56",
+     "frame.protocols": "bluetooth:hci_h4:bthci_acl:btl2cap:btatt"
+    },
+    "bluetooth": {
+     "bluetooth.src": "controller",
+     "bluetooth.dst": "host"
+    },
+    "hci_h4_raw": [
+     "02",
+     0,
+     1,
+     0,
+     1
+    ],
+    "hci_h4": {
+     "hci_h4.type": "0x02",
+     "hci_h4.direction": "0x01"
+    },
+    "bthci_acl": {
+     "bthci_acl.chandle": "0x0040",
+     "bthci_acl.src.bd_addr": "C0:FF:EE:00:00:01"
+    },
+    "btl2cap": {
+     "btl2cap.length": "47",
+     "btl2cap.cid": "0x0004"
+    },
+    "btatt": {
+     "btatt.opcode": "0x1b",
+     "btatt.handle": "0x0012",
+     "btatt.value": "a5:5a:12:00:99:a7:2d:56:b5:73:6b:6b:9e:b6:dd:76:eb:db:7a:f7:5f:6e:ed:f5:ee:ee:de:ed:dd:db:cf:b5:eb:b6:e7:ad:b5:ce:ae:6c:e6:ac:d8:e6",
+     "btatt.value_raw": [
+      "a55a120099a72d56b5736b6b9eb6dd76ebdb7af75f6eedf5eeeedeeddddbcfb5ebb6e7adb5ceae6ce6acd8e6",
+      12,
+      44,
+      0,
+      30
+     ]
+    }
+   }
+  }
+ },
+ {
+  "_index": "packets-synthetic",
+  "_type": "doc",
+  "_score": null,
+  "_source": {
+   "layers": {
+    "frame_raw": [
+     "02402033002f0004001b1200a55a130059554aa54a5462928a452249122448508a08a091110a0a0c0c142850a248a2918631318c994b1a99",
+     0,
+     56,
+     0,
+     1
+    ],
+    "frame": {
+     "frame.time_epoch": "1700000000.154800098",
+     "frame.number": "36",
+     "frame.len": "56",
+     "frame.cap_len": "56",
+     "frame.protocols": "bluetooth:hci_h4:bthci_acl:btl2cap:btatt"
+    },
+    "bluetooth": {
+     "bluetooth.src": "controller",
+     "bluetooth.dst": "host"
+    },
+    "hci_h4_raw": [
+     "02",
+     0,
+     1,
+     0,
+     1
+    ],
+    "hci_h4": {
+     "hci_h4.type": "0x02",
+     "hci_h4.direction": "0x01"
+    },
+    "bthci_acl": {
+     "bthci_acl.chandle": "0x0040",
+     "bthci_acl.src.bd_addr": "C0:FF:EE:00:00:01"
+    },
+    "btl2cap": {
+     "btl2cap.length": "47",
+     "btl2cap.cid": "0x0004"
+    },
+    "btatt": {
+     "btatt.opcode": "0x1b",
+     "btatt.handle": "0x0012",
+     "btatt.value": "a5:5a:13:00:59:55:4a:a5:4a:54:62:92:8a:45:22:49:12:24:48:50:8a:08:a0:91:11:0a:0a:0c:0c:14:28:50:a2:48:a2:91:86:31:31:8c:99:4b:1a:99",
+     "btatt.value_raw": [
+      "a55a130059554aa54a5462928a452249122448508a08a091110a0a0c0c142850a248a2918631318c994b1a99",
+      12,
+      44,
+      0,
+      30
+     ]
+    }
+   }
+  }
+ },
+ {
+  "_index": "packets-synthetic",
+  "_type": "doc",
+  "_score": null,
+  "_source": {
+   "layers": {
+    "frame_raw": [
+     "02402033002f0004001b1200a55a140099aab359cdab6b6cf5b6e7ceedbbb76f6eeeeeeedf3f6dedebe7d776dd79eb73ce79b57356b35559",
+     0,
+     56,
+     0,
+     1
+    ],
+    "frame": {
+     "frame.time_epoch": "1700000000.155104123",
+     "frame.number": "37",
+     "frame.len": "56",
+     "frame.cap_len": "56",
+     "frame.protocols": "bluetooth:hci_h4:bthci_acl:btl2cap:btatt"
+    },
+    "bluetooth": {
+     "bluetooth.src": "controller",
+     "bluetooth.dst": "host"
+    },
+    "hci_h4_raw": [
+     "02",
+     0,
+     1,
+     0,
+     1
+    ],
+    "hci_h4": {
+     "hci_h4.type": "0x02",
+     "hci_h4.direction": "0x01"
+    },
+    "bthci_acl": {
+     "bthci_acl.chandle": "0x0040",
+     "bthci_acl.src.bd_addr": "C0:FF:EE:00:00:01"
+    },
+    "btl2cap": {
+     "btl2cap.length": "47",
+     "btl2cap.cid": "0x0004"
+    },
+    "btatt": {
+     "btatt.opcode": "0x1b",
+     "btatt.handle": "0x0012",
+     "btatt.value": "a5:5a:14:00:99:aa:b3:59:cd:ab:6b:6c:f5:b6:e7:ce:ed:bb:b7:6f:6e:ee:ee:ee:df:3f:6d:ed:eb:e7:d7:76:dd:79:eb:73:ce:79:b5:73:56:b3:55:59",
+     "btatt.value_raw": [
+      "a55a140099aab359cdab6b6cf5b6e7ceedbbb76f6eeeeeeedf3f6dedebe7d776dd79eb73ce79b57356b35559",
+      12,
+      44,
+      0,
+      30
+     ]
+    }
+   }
+  }
+ },
+ {
+  "_index": "packets-synthetic",
+  "_type": "doc",
+  "_score": null,
+  "_source": {
+   "layers": {
+    "frame_raw": [
+     "02402033002f0004001b1200a55a1500658e2c68d18c62928c28a2860a42848890a090a091111111221818891285145249494a52a54ca9a6",
+     0,
+     56,
+     0,
+     1
+    ],
+    "frame": {
+     "frame.time_epoch": "1700000000.155415630",
+     "frame.number": "38",
+     "frame.len": "56",
+     "frame.cap_len": "56",
+     "frame.protocols": "bluetooth:hci_h4:bthci_acl:btl2cap:btatt"
+    },
+    "bluetooth": {
+     "bluetooth.src": "controller",
+     "bluetooth.dst": "host"
+    },
+    "hci_h4_raw": [
+     "02",
+     0,
+     1,
+     0,
+     1
+    ],
+    "hci_h4": {
+     "hci_h4.type": "0x02",
+     "hci_h4.direction": "0x01"
+    },
+    "bthci_acl": {
+     "bthci_acl.chandle": "0x0040",
+     "bthci_acl.src.bd_addr": "C0:FF:EE:00:00:01"
+    },
+    "btl2cap": {
+     "btl2cap.length": "47",
+     "btl2cap.cid": "0x0004"
+    },
+    "btatt": {
+     "btatt.opcode": "0x1b",
+     "btatt.handle": "0x0012",
+     "btatt.value": "a5:5a:15:00:65:8e:2c:68:d1:8c:62:92:8c:28:a2:86:0a:42:84:88:90:a0:90:a0:91:11:11:11:22:18:18:89:12:85:14:52:49:49:4a:52:a5:4c:a9:a6",
+     "btatt.value_raw": [
+      "a55a1500658e2c68d18c62928c28a2860a42848890a090a091111111221818891285145249494a52a54ca9a6",
+      12,
+      44,
+      0,
+      30
+     ]
+    }
+   }
+  }
+ },
+ {
+  "_index": "packets-synthetic",
+  "_type": "doc",
+  "_score": null,
+  "_source": {
+   "layers": {
+    "frame_raw": [
+     "02402033002f0004001b1200a55a1600666acce6b3acecf36e79ebaf5dd7b776f5f5f5eeeedf3f5edddbbaf6ddb6dcf5aeb5cdab59ccd565",
+     0,
+     56,
+     0,
+     1
+    ],
+    "frame": {
+     "frame.time_epoch": "1700000000.155733499",
+     "frame.number": "39",
+     "frame.len": "56",
+     "frame.cap_len": "56",
+     "frame.protocols": "bluetooth:hci_h4:bthci_acl:btl2cap:btatt"
+    },
+    "bluetooth": {
+     "bluetooth.src": "controller",
+     "bluetooth.dst": "host"
+    },
+    "hci_h4_raw": [
+     "02",
+     0,
+     1,
+     0,
+     1
+    ],
+    "hci_h4": {
+     "hci_h4.type": "0x02",
+     "hci_h4.direction": "0x01"
+    },
+    "bthci_acl": {
+     "bthci_acl.chandle": "0x0040",
+     "bthci_acl.src.bd_addr": "C0:FF:EE:00:00:01"
+    },
+    "btl2cap": {
+     "btl2cap.length": "47",
+     "btl2cap.cid": "0x0004"
+    },
+    "btatt": {
+     "btatt.opcode": "0x1b",
+     "btatt.handle": "0x0012",
+     "btatt.value": "a5:5a:16:00:66:6a:cc:e6:b3:ac:ec:f3:6e:79:eb:af:5d:d7:b7:76:f5:f5:f5:ee:ee:df:3f:5e:dd:db:ba:f6:dd:b6:dc:f5:ae:b5:cd:ab:59:cc:d5:65",
+     "btatt.value_raw": [
+      "a55a1600666acce6b3acecf36e79ebaf5dd7b776f5f5f5eeeedf3f5edddbbaf6ddb6dcf5aeb5cdab59ccd565",
+      12,
+      44,
+      0,
+      30
+     ]
+    }
+   }
+  }
+ },
+ {
+  "_index": "packets-synthetic",
+  "_type": "doc",
+  "_score": null,
+  "_source": {
+   "layers": {
+    "frame_raw": [
+     "02402033002f0004001b1200a55a1700965532993252946251851448a1444505090a09110a091112122244891430a28a4949865468d2aa69",
+     0,
+     56,
+     0,
+     1
+    ],
+    "frame": {
+     "frame.time_epoch": "1700000000.156016137",
+     "frame.number": "40",
+     "frame.len": "56",
+     "frame.cap_len": "56",
+     "frame.protocols": "bluetooth:hci_h4:bthci_acl:btl2cap:btatt"
+    },
+    "bluetooth": {
+     "bluetooth.src": "controller",
+     "bluetooth.dst": "host"
+    },
+    "hci_h4_raw": [
+     "02",
+     0,
+     1,
+     0,
+     1
+    ],
+    "hci_h4": {
+     "hci_h4.type": "0x02",
+     "hci_h4.direction": "0x01"
+    },
+    "bthci_acl": {
+     "bthci_acl.chandle": "0x0040",
+     "bthci_acl.src.bd_addr": "C0:FF:EE:00:00:01"
+    },
+    "btl2cap": {
+     "btl2cap.length": "47",
+     "btl2cap.cid": "0x0004"
+    },
+    "btatt": {
+     "btatt.opcode": "0x1b",
+     "btatt.handle": "0x0012",
+     "btatt.value": "a5:5a:17:00:96:55:32:99:32:52:94:62:51:85:14:48:a1:44:45:05:09:0a:09:11:0a:09:11:12:12:22:44:89:14:30:a2:8a:49:49:86:54:68:d2:aa:69",
+     "btatt.value_raw": [
+      "a55a1700965532993252946251851448a1444505090a09110a091112122244891430a28a4949865468d2aa69",
+      12,
+      44,
+      0,
+      30
+     ]
+    }
+   }
+  }
+ }
+]
