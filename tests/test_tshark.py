@@ -131,3 +131,12 @@ def test_tshark_failure_raises(synth_files):
 
     with pytest.raises(RuntimeError, match="exited with 2"):
         list(decode_capture(synth_files["btsnoop_h4"], "tshark", "tshark", popen=lambda a: FakeProc(b"", 2, b"boom")))
+
+
+def test_auto_falls_back_when_tshark_cannot_read(synth_files):
+    """Ubuntu's AppArmor profile makes TShark refuse files in home folders; auto mode must still work."""
+    err = b'tshark: You don\'t have permission to read the file "x".'
+    warnings: list[str] = []
+    recs = list(decode_capture(synth_files["btsnoop_h4"], "auto", "tshark", popen=lambda a: FakeProc(b"", 2, err), warnings=warnings))
+    assert len(recs) == 427 and not recs[0].source.startswith("tshark:")
+    assert any("built-in decoder" in w and "AppArmor" in w for w in warnings)

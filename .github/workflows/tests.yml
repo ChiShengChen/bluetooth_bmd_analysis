@@ -66,9 +66,13 @@ jobs:
           tshark --version | head -1
       - run: python -m pip install -e ".[all]"
       - name: Built-in decoder vs TShark on every synthetic fixture
+        # Ubuntu's AppArmor profile for tshark denies reading files under /home (the workspace),
+        # so compare copies in /tmp. The app itself falls back to the built-in decoder in that case.
         run: |
-          for f in fixtures/SYNTHETIC_demo.pklg fixtures/SYNTHETIC_demo_h4.btsnoop fixtures/SYNTHETIC_demo_monitor.btsnoop fixtures/SYNTHETIC_demo_h4_phdr.pcap fixtures/SYNTHETIC_demo_h4_phdr.pcapng; do
-            echo "== $f"
+          work="$(mktemp -d)"
+          cp fixtures/SYNTHETIC_demo* "$work/"
+          for f in "$work"/SYNTHETIC_demo.pklg "$work"/SYNTHETIC_demo_h4.btsnoop "$work"/SYNTHETIC_demo_monitor.btsnoop "$work"/SYNTHETIC_demo_h4_phdr.pcap "$work"/SYNTHETIC_demo_h4_phdr.pcapng; do
+            echo "== $(basename "$f")"
             python -m bt_analyzer inspect "$f" --compare --limit 0 > /dev/null
           done
       - run: python -m pytest -ra tests/test_compare.py tests/test_tshark.py

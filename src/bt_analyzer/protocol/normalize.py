@@ -250,9 +250,24 @@ def decode_capture(
     if which == "tshark":
         assert tshark is not None
         source = f"tshark:{path.name}"
-        for i, pkt in enumerate(stream_tshark_json(tshark, str(path), popen=popen, stop=stop), start=1):
-            yield tshark_packet_to_record(pkt, i, source)
-        return
+        yielded = False
+        try:
+            for i, pkt in enumerate(stream_tshark_json(tshark, str(path), popen=popen, stop=stop), start=1):
+                yielded = True
+                yield tshark_packet_to_record(pkt, i, source)
+            return
+        except RuntimeError as exc:
+            # "auto" only: if TShark fails before producing anything but we can read the file, use the
+            # built-in decoder rather than failing. Never mix decoders within one file.
+            if decoder != "auto" or yielded or not os.access(path, os.R_OK):
+                raise
+            msg = f"TShark could not read this file ({exc}); decoded with the built-in decoder instead"
+            if "permission" in str(exc).lower():
+                msg += (". On Ubuntu, TShark's AppArmor profile blocks files in home folders: "
+                        "move the capture to /tmp, or choose the built-in decoder")
+            log.warning(msg)
+            if warnings is not None:
+                warnings.append(msg)
     with open(path, "rb") as fh:
         fmt = detect_format(fh.read(4096))
         fh.seek(0)

@@ -45,7 +45,9 @@ def cmd_inspect(a: argparse.Namespace) -> int:
     which = resolve_decoder(a.decoder, tshark)
     if which == "builtin" and a.decoder == "auto":
         print("note: TShark not found -> using built-in fallback decoder (TShark is the decoding authority)", file=sys.stderr)
-    recs, warnings = _load(a.file, which, tshark)
+    recs, warnings = _load(a.file, "auto" if a.decoder == "auto" else which, tshark)
+    if which == "tshark" and recs and not recs[0].source.startswith("tshark:"):
+        which = "builtin"  # auto mode fell back (see warnings)
     dirs = _directions(a.direction)
     shown = [r for r in recs if dirs is None or r.direction in dirs]
     if a.json:
