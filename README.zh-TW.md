@@ -1,5 +1,7 @@
 # 藍牙 RX 封包分析器 — 使用說明
 
+[![tests](https://github.com/ChiShengChen/bluetooth_bmd_analysis/actions/workflows/tests.yml/badge.svg)](https://github.com/ChiShengChen/bluetooth_bmd_analysis/actions/workflows/tests.yml)
+
 [English README（給開發者）](README.md)
 
 這個程式可以打開「藍牙紀錄檔」，把裡面記錄的藍牙資料一筆一筆列出來，並整理成圖表，方便你檢查一台藍牙裝置傳了什麼資料給電腦、有沒有漏掉。
