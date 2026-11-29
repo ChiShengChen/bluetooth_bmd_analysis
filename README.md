@@ -1,5 +1,7 @@
 # bt-analyzer — Bluetooth host-side RX packet analyzer
 
+**[繁體中文使用說明（不需要程式經驗）](README.zh-TW.md)**
+
 A Python desktop app (PySide6 + PyQtGraph) and CLI for inspecting the Bluetooth **HCI** traffic that your own computer receives. It imports btsnoop, PacketLogger, pcap and pcapng captures, can capture live where the OS allows it, and analyzes payload streams. It also has an opt-in decoder for payloads that carry packed **PDM** (pulse-density-modulated) audio bits.
 
 It runs fully offline, with no Bluetooth hardware and no admin rights, using the included **synthetic** demo capture. The UI is available in **English and 繁體中文**, with light and dark themes.
@@ -66,6 +68,10 @@ flowchart LR
 ```
 
 ## Install
+
+**No programming experience?** Install [Python 3.11+](https://www.python.org/downloads/), download this repository as a ZIP and double-click **`start.command`** (macOS) or **`start.bat`** (Windows). The first run installs the app's Python packages into a local `.venv`, which takes a few minutes and about 500 MB. After that the app starts in seconds. The step-by-step guide is in [README.zh-TW.md](README.zh-TW.md).
+
+Manual install:
 
 ```bash
 git clone https://github.com/ChiShengChen/bluetooth_bmd_analysis.git

@@ -15,7 +15,7 @@ dependencies = [
 ]
 
 [project.optional-dependencies]
-gui = ["PySide6>=6.6", "pyqtgraph>=0.13.4"]
+gui = ["PySide6-Essentials>=6.6", "pyqtgraph>=0.13.4"]  # Essentials = QtCore/QtGui/QtWidgets; full PySide6 adds ~1 GB (WebEngine etc.)
 ble = ["bleak>=0.22"]
 dev = ["pytest>=8", "ruff>=0.5"]
 all = ["bt-analyzer[gui,ble,dev]"]
